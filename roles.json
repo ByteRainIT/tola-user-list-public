@@ -1,0 +1,182 @@
+{
+  "roles": [
+    {
+      "roleId": "1004549209913040910",
+      "roleName": "Equipe Tô Lá Brasil",
+      "slug": "equipe-to-la-brasil",
+      "file": "equipe-to-la-brasil.txt",
+      "users": [
+        {
+          "id": "usr_8fb0cb49-afe8-4d51-aca0-28b45c40273d",
+          "displayName": "Ariєl"
+        },
+        {
+          "id": "usr_2f1abff2-71ea-4afa-aef3-0fc78a8ef37c",
+          "displayName": "arkamlion"
+        },
+        {
+          "id": "usr_91f7a638-bf57-405f-ab4a-9719ddd9b215",
+          "displayName": "EuJulia"
+        },
+        {
+          "id": "usr_71c7edff-28c4-450e-a6f2-aca539ff8df2",
+          "displayName": "Hiyorishi"
+        },
+        {
+          "id": "usr_8cdf4225-fd1e-4906-a969-3068a7c2a0a4",
+          "displayName": "ʜᴀᴜɴᴛ ᴜ"
+        },
+        {
+          "id": "usr_fdb87ebd-810d-416a-9f7b-f788497b0e8c",
+          "displayName": "JouySandbox"
+        },
+        {
+          "id": "usr_785e5a54-ee29-40c0-8141-ddac8b0b2aaa",
+          "displayName": "Macouxas"
+        },
+        {
+          "id": "usr_e00d537c-ab04-4e47-8167-af6414f0ef7d",
+          "displayName": "Nghtride"
+        },
+        {
+          "id": "usr_c569f772-9ebe-44d8-b143-a9fb924e028f",
+          "displayName": "NoiteNatt"
+        },
+        {
+          "id": "usr_8cf219d7-59f6-4203-9f73-174aa39f32be",
+          "displayName": "Prey__"
+        },
+        {
+          "id": "usr_d6282f2a-abb2-408f-8f77-0077c279398a",
+          "displayName": "Sr_Ton"
+        },
+        {
+          "id": "usr_c62dc7f7-a402-4ecf-bfd4-e60e2c78ef80",
+          "displayName": "Stoppi"
+        }
+      ]
+    },
+    {
+      "roleId": "1425240613435080715",
+      "roleName": "VIP privilege",
+      "slug": "vip-privilege",
+      "file": "vip-privilege.txt",
+      "users": [
+        {
+          "id": "usr_dffe1118-9b9f-4737-9d7a-efaef4e9a9ea",
+          "displayName": "mennu"
+        }
+      ]
+    },
+    {
+      "roleId": "1240899614152982539",
+      "roleName": "VIP Elite",
+      "slug": "vip-elite",
+      "file": "vip-elite.txt",
+      "users": []
+    },
+    {
+      "roleId": "1240899406006325249",
+      "roleName": "VIP Popular",
+      "slug": "vip-popular",
+      "file": "vip-popular.txt",
+      "users": []
+    },
+    {
+      "roleId": "1004550318824095785",
+      "roleName": "Nitro Booster",
+      "slug": "nitro-booster",
+      "file": "nitro-booster.txt",
+      "users": [
+        {
+          "id": "usr_30490491-8d06-4de5-9afd-5eca8a043e5c",
+          "displayName": "༒ Bunny"
+        },
+        {
+          "id": "usr_26ec7cd9-59c9-4d9c-924f-9303c954dc5d",
+          "displayName": "Bit_1001"
+        },
+        {
+          "id": "usr_3823f93b-0470-419a-b6fa-1f83e37da6fa",
+          "displayName": "END'-'"
+        },
+        {
+          "id": "usr_17f57641-51b7-4344-8a98-d1cc182c9eeb",
+          "displayName": "ishída"
+        },
+        {
+          "id": "usr_78d64ca2-17ec-423f-b044-437e72fc5b0f",
+          "displayName": "LoganWK"
+        },
+        {
+          "id": "usr_601ca76b-517a-42e1-9162-54a934a01cb9",
+          "displayName": "Mayamoons2"
+        },
+        {
+          "id": "usr_2fb49f1e-b2dd-43b1-b382-6ca8c1c6e189",
+          "displayName": "Myeow"
+        },
+        {
+          "id": "usr_2221f021-0000-4058-97ca-c1281cfac930",
+          "displayName": "physalisk"
+        },
+        {
+          "id": "usr_bc396127-efeb-4451-97b4-d705782ed004",
+          "displayName": "SADAKI-SAM"
+        },
+        {
+          "id": "usr_96f2be00-f607-492d-a35f-c132e437b0e5",
+          "displayName": "Schuzão"
+        },
+        {
+          "id": "usr_fb55ab74-ae0b-4fe7-947d-d7a2a661608a",
+          "displayName": "Skiin"
+        },
+        {
+          "id": "usr_69a89384-ecc5-46ec-b374-6150982f0bbc",
+          "displayName": "xayxay"
+        }
+      ]
+    },
+    {
+      "roleId": "1036085125865279508",
+      "roleName": "Apoiador inicial",
+      "slug": "apoiador-inicial",
+      "file": "apoiador-inicial.txt",
+      "users": [
+        {
+          "id": "usr_1742174c-b84f-48f3-8d97-18362b18e4d4",
+          "displayName": "ʜᴇᴀᴅᴢᴢɪɴ"
+        },
+        {
+          "id": "usr_0b7420f8-ccbb-42b4-a891-229245b03a36",
+          "displayName": "Ѕander"
+        }
+      ]
+    },
+    {
+      "roleId": "1205346674365435904",
+      "roleName": "Parceiros",
+      "slug": "parceiros",
+      "file": "parceiros.txt",
+      "users": [
+        {
+          "id": "usr_615a5c1d-e919-4763-9201-82c9f4487391",
+          "displayName": "LordW"
+        }
+      ]
+    },
+    {
+      "roleId": "1369796201997799645",
+      "roleName": "Investidor",
+      "slug": "investidor",
+      "file": "investidor.txt",
+      "users": [
+        {
+          "id": "usr_c872f499-8791-44e7-b7f2-bf510ea772a4",
+          "displayName": "Miami ∗-∗"
+        }
+      ]
+    }
+  ]
+}
