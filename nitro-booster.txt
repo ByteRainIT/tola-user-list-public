@@ -2,7 +2,6 @@
 Bit_1001
 END'-'
 ishída
-LoganWK
 Mayamoons2
 Myeow
 physalisk
