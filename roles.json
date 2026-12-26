@@ -87,70 +87,6 @@
       "users": []
     },
     {
-      "roleId": "1004550318824095785",
-      "roleName": "Nitro Booster",
-      "slug": "nitro-booster",
-      "file": "nitro-booster.txt",
-      "users": [
-        {
-          "id": "usr_30490491-8d06-4de5-9afd-5eca8a043e5c",
-          "displayName": "༒ Bunny"
-        },
-        {
-          "id": "usr_26ec7cd9-59c9-4d9c-924f-9303c954dc5d",
-          "displayName": "Bit_1001"
-        },
-        {
-          "id": "usr_3823f93b-0470-419a-b6fa-1f83e37da6fa",
-          "displayName": "END'-'"
-        },
-        {
-          "id": "usr_601ca76b-517a-42e1-9162-54a934a01cb9",
-          "displayName": "Mayamoons2"
-        },
-        {
-          "id": "usr_2fb49f1e-b2dd-43b1-b382-6ca8c1c6e189",
-          "displayName": "Myeow"
-        },
-        {
-          "id": "usr_2221f021-0000-4058-97ca-c1281cfac930",
-          "displayName": "physalisk"
-        },
-        {
-          "id": "usr_96f2be00-f607-492d-a35f-c132e437b0e5",
-          "displayName": "Schuzão"
-        },
-        {
-          "id": "usr_fb55ab74-ae0b-4fe7-947d-d7a2a661608a",
-          "displayName": "Skiin"
-        },
-        {
-          "id": "usr_69a89384-ecc5-46ec-b374-6150982f0bbc",
-          "displayName": "xayxay"
-        }
-      ]
-    },
-    {
-      "roleId": "1036085125865279508",
-      "roleName": "Apoiador inicial",
-      "slug": "apoiador-inicial",
-      "file": "apoiador-inicial.txt",
-      "users": [
-        {
-          "id": "usr_1742174c-b84f-48f3-8d97-18362b18e4d4",
-          "displayName": "ʜᴇᴀᴅᴢᴢɪɴ"
-        },
-        {
-          "id": "usr_17f57641-51b7-4344-8a98-d1cc182c9eeb",
-          "displayName": "ishída"
-        },
-        {
-          "id": "usr_0b7420f8-ccbb-42b4-a891-229245b03a36",
-          "displayName": "Ѕander"
-        }
-      ]
-    },
-    {
       "roleId": "1205346674365435904",
       "roleName": "Parceiros",
       "slug": "parceiros",
@@ -159,6 +95,10 @@
         {
           "id": "usr_615a5c1d-e919-4763-9201-82c9f4487391",
           "displayName": "LordW"
+        },
+        {
+          "id": "usr_0b7420f8-ccbb-42b4-a891-229245b03a36",
+          "displayName": "Ѕander"
         }
       ]
     },
@@ -171,6 +111,738 @@
         {
           "id": "usr_c872f499-8791-44e7-b7f2-bf510ea772a4",
           "displayName": "Miami ∗-∗"
+        },
+        {
+          "id": "usr_96f2be00-f607-492d-a35f-c132e437b0e5",
+          "displayName": "Schuzão"
+        }
+      ]
+    },
+    {
+      "roleId": "1001347108575641681",
+      "roleName": "Gurizada",
+      "slug": "gurizada",
+      "file": "gurizada.txt",
+      "users": [
+        {
+          "id": "usr_9b1c7e76-9a57-4e3a-b5d6-2d7f42a6e386",
+          "displayName": "_₣ØЖ¥_"
+        },
+        {
+          "id": "usr_0ff66a9e-722a-403e-a63a-3d9dd908c670",
+          "displayName": "- GiGi"
+        },
+        {
+          "id": "usr_d1a7172e-7034-46a0-80ce-f6fe641c8f6b",
+          "displayName": "-Batatinha-"
+        },
+        {
+          "id": "usr_de13b944-351e-4b2b-8f58-6f9e4b4c6064",
+          "displayName": "-Guss-"
+        },
+        {
+          "id": "usr_c07ae9b2-c8fc-4985-90fb-643ac5aaef1a",
+          "displayName": "․Raya․"
+        },
+        {
+          "id": "usr_20bce236-5863-4e4a-b66c-3962f962f6b1",
+          "displayName": "·Defu·"
+        },
+        {
+          "id": "usr_bc751cf5-4387-4d04-8f73-e7d93b0e9d3f",
+          "displayName": "'-'Gibson'-'"
+        },
+        {
+          "id": "usr_ce08e769-9dc8-449b-8b89-78e84c21dffe",
+          "displayName": "（ s k i i）"
+        },
+        {
+          "id": "usr_30490491-8d06-4de5-9afd-5eca8a043e5c",
+          "displayName": "༒ Bunny"
+        },
+        {
+          "id": "usr_0f5a0a70-716e-4d83-a69d-50cd062f03f7",
+          "displayName": "༒Mᴀɪ-Bᴀᴋᴀクン༒"
+        },
+        {
+          "id": "usr_5e04169f-e83a-4762-b768-fb62af8bc5e6",
+          "displayName": "°Saw"
+        },
+        {
+          "id": "usr_555a6169-ed95-49ad-b8b2-5f40f5511bba",
+          "displayName": "°TSUKI°"
+        },
+        {
+          "id": "usr_3f89d1bf-7727-439d-ba88-c8d0021ad5ec",
+          "displayName": "aike_milanesaღ"
+        },
+        {
+          "id": "usr_c74b0607-eca5-4721-95d6-c636c9080ca5",
+          "displayName": "Aki Viko"
+        },
+        {
+          "id": "usr_53bec351-16ae-4286-8e4d-f71827ab3667",
+          "displayName": "AlaricHorse"
+        },
+        {
+          "id": "usr_088ad5ee-ed58-432a-9340-7758649814ae",
+          "displayName": "arkandemon"
+        },
+        {
+          "id": "usr_9cd59dae-cbe5-4204-bc2c-a5070ac009c2",
+          "displayName": "arthur_159"
+        },
+        {
+          "id": "usr_1fa63d27-a4ac-47a8-a085-8eee230e28d1",
+          "displayName": "Arthurzeirax1"
+        },
+        {
+          "id": "usr_73a12028-0e54-49ea-b52d-273951be1560",
+          "displayName": "BillyB0y"
+        },
+        {
+          "id": "usr_26ec7cd9-59c9-4d9c-924f-9303c954dc5d",
+          "displayName": "Bit_1001"
+        },
+        {
+          "id": "usr_f52627c4-348a-4823-b327-f650225fc0b3",
+          "displayName": "Bru Gatto"
+        },
+        {
+          "id": "usr_99dd00ca-7c79-404d-a99f-2069bd607715",
+          "displayName": "BΛILEDツ"
+        },
+        {
+          "id": "usr_047971d9-35e0-42cd-a23a-cf1ef86f4f4c",
+          "displayName": "C͟i͟e͟l͟"
+        },
+        {
+          "id": "usr_49cefa6a-258a-40b4-93ae-72e746352a6d",
+          "displayName": "CookieComSorvet"
+        },
+        {
+          "id": "usr_555a6daf-a665-46cb-a5bb-73c01cc610b8",
+          "displayName": "ᴄʜᴀᴅᴏᴡ 影"
+        },
+        {
+          "id": "usr_352096ba-2b58-4d01-bdba-daae7d89a29a",
+          "displayName": "D e e k u"
+        },
+        {
+          "id": "usr_34b4260d-4c20-46c0-ab46-7deb1c1ba58d",
+          "displayName": "D4rkElegance"
+        },
+        {
+          "id": "usr_9ec7ac07-a293-446e-8173-ae17724ead40",
+          "displayName": "Dahiras"
+        },
+        {
+          "id": "usr_cac5d8f6-f7c0-4ae9-90ba-9c21ef4f35ef",
+          "displayName": "Daınty"
+        },
+        {
+          "id": "usr_02ea478f-c39b-4330-94c5-ca7c2b6f902e",
+          "displayName": "D͟a͟s͟h͟先輩"
+        },
+        {
+          "id": "usr_37de0daa-a329-4b31-b318-aa22a780df29",
+          "displayName": "Demontyz_"
+        },
+        {
+          "id": "usr_48c25b8e-3e88-4d95-bdad-702ddb3cbf9f",
+          "displayName": "Denieer"
+        },
+        {
+          "id": "usr_dc7e995f-9522-4ef3-8c7c-2fd3392c058e",
+          "displayName": "diegohrf"
+        },
+        {
+          "id": "usr_11064ab1-84e9-420e-938c-15f7c404832f",
+          "displayName": "DJGames_DJE"
+        },
+        {
+          "id": "usr_5253f337-e890-4aa2-b441-c40292ff2e73",
+          "displayName": "Dududagao2121"
+        },
+        {
+          "id": "usr_b2f7b8b6-ce34-444e-84ff-60422ca13873",
+          "displayName": "Edgarto"
+        },
+        {
+          "id": "usr_d9f00669-f484-4242-87f1-1e401134367a",
+          "displayName": "ElfoBigodudo"
+        },
+        {
+          "id": "usr_fde35712-8be6-454d-8b55-31df56855154",
+          "displayName": "ElGuinomo"
+        },
+        {
+          "id": "usr_3823f93b-0470-419a-b6fa-1f83e37da6fa",
+          "displayName": "END'-'"
+        },
+        {
+          "id": "usr_c7d1042e-5725-4eb6-8939-fa10ddf54905",
+          "displayName": "Eris Koschka"
+        },
+        {
+          "id": "usr_d1ee7bcb-f026-463d-a5e4-86669a6f42a6",
+          "displayName": "ｆｅｈツ_ＶＲ"
+        },
+        {
+          "id": "usr_677a78a2-0a1d-4163-b83d-5d50bff98c7a",
+          "displayName": "Fhon"
+        },
+        {
+          "id": "usr_39bb727b-10d9-44b4-875e-9c1f09693b06",
+          "displayName": "Frankzera"
+        },
+        {
+          "id": "usr_6d064e9d-3c2e-4be6-8758-2f443ef87eed",
+          "displayName": "Fuuras"
+        },
+        {
+          "id": "usr_0b405a3b-0d01-432f-985b-df15033c689f",
+          "displayName": "Garma"
+        },
+        {
+          "id": "usr_648202a8-b628-49df-ad04-b07f4032d557",
+          "displayName": "GeodeoVR"
+        },
+        {
+          "id": "usr_647ffda5-7de9-4100-89d9-c1ed5b6a9dfe",
+          "displayName": "H a n n"
+        },
+        {
+          "id": "usr_0ccbc90c-5286-4d7c-a4a3-52d3c2a258c7",
+          "displayName": "helio19"
+        },
+        {
+          "id": "usr_8f1407b0-be45-4416-a026-926edb21873c",
+          "displayName": "Humi 歩心"
+        },
+        {
+          "id": "usr_1742174c-b84f-48f3-8d97-18362b18e4d4",
+          "displayName": "ʜᴇᴀᴅᴢᴢɪɴ"
+        },
+        {
+          "id": "usr_80cf566a-69b5-4182-9d94-82d6e326fc95",
+          "displayName": "Icarokk"
+        },
+        {
+          "id": "usr_2bc3078c-0cff-430e-8d0b-65542e6817f6",
+          "displayName": "IchigoDP"
+        },
+        {
+          "id": "usr_7e5bc1e0-e1d3-4658-803c-7ea6fec78a51",
+          "displayName": "Ignis-X"
+        },
+        {
+          "id": "usr_03237215-32d8-44fc-b657-8e2feb4388be",
+          "displayName": "ImLau"
+        },
+        {
+          "id": "usr_5d5aa603-a40e-47e0-a08d-2bdd6c4160bb",
+          "displayName": "indernacht"
+        },
+        {
+          "id": "usr_105f0a04-c92e-44da-bfc8-d41397f1e336",
+          "displayName": "Inexorável"
+        },
+        {
+          "id": "usr_17f57641-51b7-4344-8a98-d1cc182c9eeb",
+          "displayName": "ishída"
+        },
+        {
+          "id": "usr_d93e46de-cf4f-4c2d-bb98-c0705dc0dc54",
+          "displayName": "IzunaHyoudou"
+        },
+        {
+          "id": "usr_e810a477-8190-4086-822d-4fa5f3000416",
+          "displayName": "jefferson_z"
+        },
+        {
+          "id": "usr_84c75f51-9adc-43ff-82f8-cc70caa4b10b",
+          "displayName": "juljnha"
+        },
+        {
+          "id": "usr_d1cc7653-3f6b-4b50-ad67-660652572856",
+          "displayName": "KagutoGin"
+        },
+        {
+          "id": "usr_6cab1691-5b08-437f-a280-6a19d6f5db53",
+          "displayName": "Kame_Kage"
+        },
+        {
+          "id": "usr_1b0db96f-60d7-48ee-be7a-9e5d0fa8cacb",
+          "displayName": "Kani͢"
+        },
+        {
+          "id": "usr_c0a2a927-6355-4016-b788-29d1fc06828b",
+          "displayName": "Katsume_typh"
+        },
+        {
+          "id": "usr_d60100df-d371-409f-9b3a-c6480e132e45",
+          "displayName": "Kena Sceptrum"
+        },
+        {
+          "id": "usr_c0b70b11-7a10-4663-9264-82e27ba72038",
+          "displayName": "Kingnaldo"
+        },
+        {
+          "id": "usr_04010045-2697-40b7-b395-9a815d513fbd",
+          "displayName": "kiwiyoula"
+        },
+        {
+          "id": "usr_6cea8241-eb9c-4800-a409-0efcb1da1fe5",
+          "displayName": "Kozakisou"
+        },
+        {
+          "id": "usr_dc983d83-2b8e-4760-8fb7-3790bbae0a0e",
+          "displayName": "Krulgan"
+        },
+        {
+          "id": "usr_8e1b6cf7-676f-4779-9dee-e79c574ebda8",
+          "displayName": "Lagrima"
+        },
+        {
+          "id": "usr_49b9cc1f-1c9d-42d0-89af-80c82514ea7b",
+          "displayName": "Larré"
+        },
+        {
+          "id": "usr_4e836f8f-753e-4b39-a39d-fa0aec948828",
+          "displayName": "LeonardoR732"
+        },
+        {
+          "id": "usr_ee2d0ac1-224a-4036-bf0b-7e4098e61425",
+          "displayName": "Lex٭"
+        },
+        {
+          "id": "usr_4d8e6707-53cf-4b2b-96c7-d7aec8674eaa",
+          "displayName": "libicosmico"
+        },
+        {
+          "id": "usr_78d64ca2-17ec-423f-b044-437e72fc5b0f",
+          "displayName": "LoganWK"
+        },
+        {
+          "id": "usr_60dead3f-7ff8-4d72-b59d-a1663c617d60",
+          "displayName": "loverynightmare"
+        },
+        {
+          "id": "usr_2247cb0e-5541-458e-b6e0-7a34916fa3f5",
+          "displayName": "Luwolf_"
+        },
+        {
+          "id": "usr_e7a72060-3dbb-482c-9648-ec0eac5544cf",
+          "displayName": "LyphiVR"
+        },
+        {
+          "id": "usr_601ca76b-517a-42e1-9162-54a934a01cb9",
+          "displayName": "Mayamoons2"
+        },
+        {
+          "id": "usr_21919128-4ce6-4d2c-a20e-2092a5624b75",
+          "displayName": "MelliMao"
+        },
+        {
+          "id": "usr_89ecb2d2-407a-4879-ae86-970c294f8f64",
+          "displayName": "Milaah"
+        },
+        {
+          "id": "usr_badbcfa2-664b-414b-8a8f-5856e2b05279",
+          "displayName": "MingauNezcau"
+        },
+        {
+          "id": "usr_b1ae8d5b-de20-4918-918a-1a6c206d60ec",
+          "displayName": "mirahmiss"
+        },
+        {
+          "id": "usr_726eb5a8-4899-4370-9e6e-fe0a896545de",
+          "displayName": "Mix300"
+        },
+        {
+          "id": "usr_6eed96e0-c681-471b-851e-1e90fb465afd",
+          "displayName": "mizumei"
+        },
+        {
+          "id": "usr_0bed79ce-f76e-41c2-9597-b1970f6e0d20",
+          "displayName": "moonlelet"
+        },
+        {
+          "id": "usr_4472d753-2304-4dc0-9b44-800f41499ec4",
+          "displayName": "Mutre"
+        },
+        {
+          "id": "usr_2fb49f1e-b2dd-43b1-b382-6ca8c1c6e189",
+          "displayName": "Myeow"
+        },
+        {
+          "id": "usr_baf1b425-cb50-4dc4-9e02-1f8df91da375",
+          "displayName": "Mylli"
+        },
+        {
+          "id": "usr_b8578594-d8ca-421b-bc59-c547f89c1a8d",
+          "displayName": "nayara2246"
+        },
+        {
+          "id": "usr_a2416694-e45c-4459-a566-1ca8a5e89220",
+          "displayName": "Nykah"
+        },
+        {
+          "id": "usr_fcc6ca5b-daea-4512-95c4-0fbd542f988f",
+          "displayName": "O Gui"
+        },
+        {
+          "id": "usr_04abaf31-3ef1-4984-bf29-650c7c8fd9bc",
+          "displayName": "O N E E"
+        },
+        {
+          "id": "usr_da48c698-9f5f-4626-bac6-b107d94fccaf",
+          "displayName": "OdeHunt"
+        },
+        {
+          "id": "usr_8183706a-a804-4205-a2f4-acb15c9eb4ff",
+          "displayName": "OL1VE1R4"
+        },
+        {
+          "id": "usr_df993f1a-449d-4e22-865c-5c3d96a90035",
+          "displayName": "ousya1"
+        },
+        {
+          "id": "usr_858eea0b-c4e3-43a2-9d8f-18d66a3419ac",
+          "displayName": "pãocommortadela"
+        },
+        {
+          "id": "usr_3cb810b4-15f9-459f-9a95-b5046c63d741",
+          "displayName": "Pato no Tucupi"
+        },
+        {
+          "id": "usr_2221f021-0000-4058-97ca-c1281cfac930",
+          "displayName": "physalisk"
+        },
+        {
+          "id": "usr_7d108e24-f5da-4edf-b3d3-8117e2536b68",
+          "displayName": "Pudym"
+        },
+        {
+          "id": "usr_28f9316c-d51d-4f39-b648-c42ffc9886a8",
+          "displayName": "Rayi"
+        },
+        {
+          "id": "usr_3e54f876-81ea-4d5e-931f-95cd64f4cac8",
+          "displayName": "RCDesenhista"
+        },
+        {
+          "id": "usr_170013f9-7795-4570-900d-e6a9ee7b7262",
+          "displayName": "rericke"
+        },
+        {
+          "id": "usr_e7b0c29b-dd40-45a3-8d5a-d5b2ac3f7c66",
+          "displayName": "Rickxyy"
+        },
+        {
+          "id": "usr_cea1de6e-4e8d-4251-8240-13ca07f303d6",
+          "displayName": "Rikka Shirosaki"
+        },
+        {
+          "id": "usr_52269aa4-350a-42e8-b4ed-ed4a28be4a86",
+          "displayName": "Rimoto"
+        },
+        {
+          "id": "usr_171d15f2-b8eb-4f38-8ef5-3638e0d2c11d",
+          "displayName": "RyouMisaki123"
+        },
+        {
+          "id": "usr_54d93b09-dea8-4cdd-aa7b-8560900306a0",
+          "displayName": "Samuel_763"
+        },
+        {
+          "id": "usr_926bb9fc-0e39-4f97-838e-191afce29103",
+          "displayName": "Selfie10"
+        },
+        {
+          "id": "usr_7b309966-a25d-4cb1-b852-aa9fdf696e6f",
+          "displayName": "Shoki FoxZ"
+        },
+        {
+          "id": "usr_aad66575-4446-4d07-8c07-4f515bede88f",
+          "displayName": "Sʰᵒᵝʸ®"
+        },
+        {
+          "id": "usr_fb55ab74-ae0b-4fe7-947d-d7a2a661608a",
+          "displayName": "Skiin"
+        },
+        {
+          "id": "usr_08834d5e-406c-4653-8af0-83dc0c7afd55",
+          "displayName": "Sn͕̰̳̏͝͡ʸʸɗ"
+        },
+        {
+          "id": "usr_5ee4c5f8-0fa3-4f7c-9f3a-4e9ea13aaf6d",
+          "displayName": "Soneca-"
+        },
+        {
+          "id": "usr_7355bf16-f28f-45a9-802a-5aa58627b2a7",
+          "displayName": "SpaceTz"
+        },
+        {
+          "id": "usr_da7aece7-008c-4ca3-b6f3-2407d8355368",
+          "displayName": "Stingshot"
+        },
+        {
+          "id": "usr_478d472f-e251-40cd-9a87-6a9a41645278",
+          "displayName": "SylphinT"
+        },
+        {
+          "id": "usr_816a0de1-5665-4404-8cf1-1486b1c35b00",
+          "displayName": "szHorii_"
+        },
+        {
+          "id": "usr_c24f3a5f-ef0b-4f7e-98c0-8188e705c1cb",
+          "displayName": "TalvezSup"
+        },
+        {
+          "id": "usr_28fee94f-1237-4135-afb3-5eb185d73dfd",
+          "displayName": "teteuzinhø"
+        },
+        {
+          "id": "usr_b12e000d-7016-4edd-b452-63c1e11b0a77",
+          "displayName": "The_Nyoka"
+        },
+        {
+          "id": "usr_7607a337-09be-4acd-9dd7-0d50963d57e0",
+          "displayName": "Ticachu"
+        },
+        {
+          "id": "usr_7e6d66d7-a0dd-47a8-8f11-4e9e16d9445b",
+          "displayName": "Tiso_"
+        },
+        {
+          "id": "usr_945bbdad-f6dc-40d9-8eac-af5f85391489",
+          "displayName": "viole7z"
+        },
+        {
+          "id": "usr_a268e904-ce92-4921-afbe-8e30f401a81b",
+          "displayName": "VirtualDJ"
+        },
+        {
+          "id": "usr_c5768ed9-469c-4c47-85a5-1942cf938c5d",
+          "displayName": "waeky"
+        },
+        {
+          "id": "usr_4cbef9e5-6671-4215-a531-c47da2d395aa",
+          "displayName": "WeslleyCreyCrey"
+        },
+        {
+          "id": "usr_2d852b8d-0768-4c9d-a15a-556f28a1887d",
+          "displayName": "Winchelz"
+        },
+        {
+          "id": "usr_69a89384-ecc5-46ec-b374-6150982f0bbc",
+          "displayName": "xayxay"
+        },
+        {
+          "id": "usr_856733dc-d0ef-488d-a68f-ce43709974a5",
+          "displayName": "ˣnatˣ"
+        },
+        {
+          "id": "usr_c13c4757-1222-4e19-8f4c-dbdfad4eac7f",
+          "displayName": "xXKNDXx"
+        },
+        {
+          "id": "usr_afd49c7b-0216-4082-8773-b85d310de626",
+          "displayName": "Y4SUSH1"
+        },
+        {
+          "id": "usr_229eef91-a0fc-4542-a5b4-4a9b2f7b3876",
+          "displayName": "YARNH"
+        },
+        {
+          "id": "usr_eb0648a4-c769-468a-b921-5292170e34ac",
+          "displayName": "yNova"
+        },
+        {
+          "id": "usr_8621dce7-474c-4d00-9142-1af4cfbfad0f",
+          "displayName": "Yumi-sama"
+        },
+        {
+          "id": "usr_3c9e8bff-298a-44cb-ad88-0ed01faf1af5",
+          "displayName": "ღ Saki 愛"
+        },
+        {
+          "id": "usr_33f33a0d-3490-44ec-a2a5-223dc6114524",
+          "displayName": "ღStar_userღ"
+        },
+        {
+          "id": "usr_bc7e5841-a41b-4361-8339-16be5f274d6b",
+          "displayName": "수아 Sua"
+        },
+        {
+          "id": "usr_e94a9cab-e305-4167-a910-b8bbe3a8d7d4",
+          "displayName": "あざらしww"
+        },
+        {
+          "id": "usr_a36d6268-127a-4796-a78f-3b9f3ad0b848",
+          "displayName": "ミ Yuri 彡"
+        },
+        {
+          "id": "usr_1447fd16-c0fe-42b1-a108-029794ab2851",
+          "displayName": "炎ＦＥＬＰＥ"
+        },
+        {
+          "id": "usr_7fc8fe89-49d0-45ff-8101-c9697cf0bf4e",
+          "displayName": "陰Saga陽"
+        }
+      ]
+    },
+    {
+      "roleId": "1036085125865279508",
+      "roleName": "Apoiador inicial",
+      "slug": "apoiador-inicial",
+      "file": "apoiador-inicial.txt",
+      "users": [
+        {
+          "id": "usr_8fb0cb49-afe8-4d51-aca0-28b45c40273d",
+          "displayName": "Ariєl"
+        },
+        {
+          "id": "usr_1742174c-b84f-48f3-8d97-18362b18e4d4",
+          "displayName": "ʜᴇᴀᴅᴢᴢɪɴ"
+        },
+        {
+          "id": "usr_17f57641-51b7-4344-8a98-d1cc182c9eeb",
+          "displayName": "ishída"
+        },
+        {
+          "id": "usr_c62dc7f7-a402-4ecf-bfd4-e60e2c78ef80",
+          "displayName": "Stoppi"
+        },
+        {
+          "id": "usr_0b7420f8-ccbb-42b4-a891-229245b03a36",
+          "displayName": "Ѕander"
+        }
+      ]
+    },
+    {
+      "roleId": "1494911651395276890",
+      "roleName": "Novatracker",
+      "slug": "novatracker",
+      "file": "novatracker.txt",
+      "users": [
+        {
+          "id": "usr_8fb0cb49-afe8-4d51-aca0-28b45c40273d",
+          "displayName": "Ariєl"
+        },
+        {
+          "id": "usr_91f7a638-bf57-405f-ab4a-9719ddd9b215",
+          "displayName": "EuJulia"
+        },
+        {
+          "id": "usr_71c7edff-28c4-450e-a6f2-aca539ff8df2",
+          "displayName": "Hiyorishi"
+        },
+        {
+          "id": "usr_785e5a54-ee29-40c0-8141-ddac8b0b2aaa",
+          "displayName": "Macouxas"
+        },
+        {
+          "id": "usr_2fb49f1e-b2dd-43b1-b382-6ca8c1c6e189",
+          "displayName": "Myeow"
+        },
+        {
+          "id": "usr_c569f772-9ebe-44d8-b143-a9fb924e028f",
+          "displayName": "NoiteNatt"
+        },
+        {
+          "id": "usr_8cf219d7-59f6-4203-9f73-174aa39f32be",
+          "displayName": "Prey__"
+        },
+        {
+          "id": "usr_d6282f2a-abb2-408f-8f77-0077c279398a",
+          "displayName": "Sr_Ton"
+        },
+        {
+          "id": "usr_0b7420f8-ccbb-42b4-a891-229245b03a36",
+          "displayName": "Ѕander"
+        }
+      ]
+    },
+    {
+      "roleId": "1004550318824095785",
+      "roleName": "Nitro Booster",
+      "slug": "nitro-booster",
+      "file": "nitro-booster.txt",
+      "users": [
+        {
+          "id": "usr_30490491-8d06-4de5-9afd-5eca8a043e5c",
+          "displayName": "༒ Bunny"
+        },
+        {
+          "id": "usr_8fb0cb49-afe8-4d51-aca0-28b45c40273d",
+          "displayName": "Ariєl"
+        },
+        {
+          "id": "usr_26ec7cd9-59c9-4d9c-924f-9303c954dc5d",
+          "displayName": "Bit_1001"
+        },
+        {
+          "id": "usr_3823f93b-0470-419a-b6fa-1f83e37da6fa",
+          "displayName": "END'-'"
+        },
+        {
+          "id": "usr_91f7a638-bf57-405f-ab4a-9719ddd9b215",
+          "displayName": "EuJulia"
+        },
+        {
+          "id": "usr_71c7edff-28c4-450e-a6f2-aca539ff8df2",
+          "displayName": "Hiyorishi"
+        },
+        {
+          "id": "usr_785e5a54-ee29-40c0-8141-ddac8b0b2aaa",
+          "displayName": "Macouxas"
+        },
+        {
+          "id": "usr_601ca76b-517a-42e1-9162-54a934a01cb9",
+          "displayName": "Mayamoons2"
+        },
+        {
+          "id": "usr_dffe1118-9b9f-4737-9d7a-efaef4e9a9ea",
+          "displayName": "mennu"
+        },
+        {
+          "id": "usr_2fb49f1e-b2dd-43b1-b382-6ca8c1c6e189",
+          "displayName": "Myeow"
+        },
+        {
+          "id": "usr_c569f772-9ebe-44d8-b143-a9fb924e028f",
+          "displayName": "NoiteNatt"
+        },
+        {
+          "id": "usr_2221f021-0000-4058-97ca-c1281cfac930",
+          "displayName": "physalisk"
+        },
+        {
+          "id": "usr_8cf219d7-59f6-4203-9f73-174aa39f32be",
+          "displayName": "Prey__"
+        },
+        {
+          "id": "usr_bc396127-efeb-4451-97b4-d705782ed004",
+          "displayName": "SADAKI-SAM"
+        },
+        {
+          "id": "usr_96f2be00-f607-492d-a35f-c132e437b0e5",
+          "displayName": "Schuzão"
+        },
+        {
+          "id": "usr_fb55ab74-ae0b-4fe7-947d-d7a2a661608a",
+          "displayName": "Skiin"
+        },
+        {
+          "id": "usr_d6282f2a-abb2-408f-8f77-0077c279398a",
+          "displayName": "Sr_Ton"
+        },
+        {
+          "id": "usr_69a89384-ecc5-46ec-b374-6150982f0bbc",
+          "displayName": "xayxay"
         }
       ]
     }
